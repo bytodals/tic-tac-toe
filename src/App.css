@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  background-color: #23142e;
+}
+
+
+.game {
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+  align-items: center;
+  height: 500px;
+  width: 500px;
+  background-color: #0f0f0ff1;
+  padding-bottom: 15%;
+  border-radius: 20px;
+  box-shadow: 10px 10px black;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  font-size: 3.7rem;
+  color: #ffda61ee;
+  font-weight: bold;
+  text-shadow: 2px 1px 10px #000000;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  background: #000000;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.restart-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #000000ef;
+  color: #aa86cc;
+  font-weight:200;
+  font-size: 24px;
+  text-transform: uppercase;
+  border: 1px#000000;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: "Geo", sans-serif;
+}
+
+.restart-btn:hover {
+  color: rgb(0, 0, 0);
+  text-shadow: 0 0 3px  #00ff158f, 0 0 3px #000000cc;
+  background: #833AB4;
+  background: linear-gradient(90deg,rgba(131, 58, 180, 0.849) 0%, rgba(48, 253, 29, 0.705) 30%, rgba(38, 166, 166, 1) 53%, rgba(217, 136, 230, 0.88) 70%, rgba(255, 226, 153, 1) 90%);
+}
